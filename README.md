@@ -8,6 +8,7 @@ A Python console application that simulates and compares classical CPU schedulin
 
 ## Contents
 
+<<<<<<< HEAD
 - [Algorithms](#algorithms)
 - [Features](#features)
 - [How to Run](#how-to-run)
@@ -19,6 +20,10 @@ A Python console application that simulates and compares classical CPU schedulin
 - [Members](#members)
 - [Academic Information](#academic-information)
 - [Disclosure of Assistance and Tools](#disclosure-of-assistance-and-tools)
+=======
+* [**User Guide (`USER_GUIDE.md`)**](USER_GUIDE.md) — Setup requirements, interactive menu controls, input rules, and output interpretation.
+* [**Testing Evidence (`TESTING.md`)**](TESTS.md) — Verified test cases (`TC1`–`TC8`) comparing expected vs. actual console outputs and input validation checks.
+>>>>>>> c3201f5e3776bfa3f8bc80230ac21aa2f6f2cc89
 
 ## Algorithms
 
@@ -190,4 +195,16 @@ Group-9-CPU-SCHEDULING-PT101/
 
 ## Disclosure of Assistance and Tools
 
+<<<<<<< HEAD
 This project was developed with the assistance of an AI tool (Gemini, by Google), which helped structure the modular codebase, console interface, and documentation. All group members reviewed, ran, and verified the algorithms and test cases and are responsible for understanding and explaining the implementation.
+=======
+## Supported Algorithms & Metrics
+
+* **Algorithms:** FCFS, Non-Preemptive SJF, Preemptive SRTF, and Round Robin (with quantum step trace).
+* **Calculated Metrics:**
+  * **Completion Time (`CT`):** Timestamp when the process finishes execution.
+  * **Turnaround Time (`TAT`):** $\text{TAT} = \text{CT} - \text{AT}$
+  * **Waiting Time (`WT`):** $\text{WT} = \text{TAT} - \text{BT}$
+  * **Response Time (`RT`):** $\text{RT} = \text{First Start Time} - \text{AT}$
+  * **Summary Averages:** Average `TAT`, Average `WT`, and Average `RT` printed alongside an ASCII Gantt chart timeline.
+>>>>>>> c3201f5e3776bfa3f8bc80230ac21aa2f6f2cc89
