@@ -34,7 +34,7 @@ def run_round_robin(processes, quantum):
                 next_index += 1
             continue
 
-        current_proc = ready_queue.pop(0)
+        current_proc = ready_queue.pop(0) #poppp
 
         if current_proc["start"] is None:
             current_proc["start"] = current_time
@@ -58,7 +58,7 @@ def run_round_robin(processes, quantum):
         step += 1
 
         # add new arrived processes and then put the current process back in line
-        while next_index < n and procs[next_index]["at"] <= current_time:
+        while next_index < n and procs[next_index]["at"] <= current_time: # while nexttttttt
             ready_queue.append(procs[next_index])
             next_index += 1
 
