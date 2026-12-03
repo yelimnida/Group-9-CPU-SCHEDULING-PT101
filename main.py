@@ -81,14 +81,14 @@ def compare_all(processes, quantum):
     print("\n" + "=" * 68)
     print("ALGORITHM COMPARISON SUMMARY")
     print("=" * 68)
-    print(f"{'Algorithm':<42}{'Avg TAT':<10}{'Avg WT':<10}{'Avg RT':<10}")
-    print("-" * 68)
+    print(f"{'Algorithm':<50}{'Avg TAT':<10}{'Avg WT':<10}{'Avg RT':<10}")
+    print("-" * 80)
     for r in results:
         n = len(r["processes"])
         tat = sum(p["tat"] for p in r["processes"]) / n
         wt = sum(p["wt"] for p in r["processes"]) / n
         rt = sum(p["rt"] for p in r["processes"]) / n
-        print(f"{r['name']:<42}{tat:<10.2f}{wt:<10.2f}{rt:<10.2f}")
+        print(f"{r['name']:<50}{tat:<10.2f}{wt:<10.2f}{rt:<10.2f}")
     print("=" * 68)
 
 
